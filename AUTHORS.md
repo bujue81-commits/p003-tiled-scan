@@ -1,4 +1,4 @@
 # Team
 
 - Chenchen Liu, co-lead and submission representative
-- Fang Yuan, co-lead
+- [Fang Yuan (@Stopheles)](https://github.com/Stopheles), co-lead
